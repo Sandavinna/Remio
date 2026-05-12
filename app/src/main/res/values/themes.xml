@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Normal app theme (used after the splash screen). -->
+    <style name="Theme.Remio" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <!-- Android 12+ system splash screen theme. -->
+    <style name="Theme.Remio.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/remio_splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.Remio</item>
+    </style>
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "614621099996",
+    "project_id": "remio-93d9c",
+    "storage_bucket": "remio-93d9c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:614621099996:android:a18af605dd88a78bfe4119",
+        "android_client_info": {
+          "package_name": "com.remio.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPcPmFxnLv4A9HXH5Tu0dmgqhe_fQDctU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
